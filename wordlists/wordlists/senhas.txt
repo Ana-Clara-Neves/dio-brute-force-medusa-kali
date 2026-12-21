@@ -1,0 +1,11 @@
+123456
+password
+admin
+msfadmin
+root
+toor
+guest
+qwerty
+letmein
+service
+postgres
